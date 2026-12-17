@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 291,
     "timeDay": 265,
-    "timeWeek": 281,
+    "timeWeek": 280,
     "timeMonth": 291,
     "timeYear": 291,
     "dailyMinutesDown": {}
@@ -29,8 +29,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1305,
-    "timeDay": 1474,
-    "timeWeek": 1515,
+    "timeDay": 1470,
+    "timeWeek": 1513,
     "timeMonth": 1305,
     "timeYear": 1305,
     "dailyMinutesDown": {}
@@ -40,22 +40,22 @@
     "url": "https://api.lynkbyte.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.lynkbyte.com.ico",
     "slug": "api",
-    "status": "up",
-    "uptime": "91.06%",
-    "uptimeDay": "23.05%",
-    "uptimeWeek": "65.15%",
-    "uptimeMonth": "91.06%",
-    "uptimeYear": "91.06%",
+    "status": "down",
+    "uptime": "91.11%",
+    "uptimeDay": "26.04%",
+    "uptimeWeek": "65.29%",
+    "uptimeMonth": "91.11%",
+    "uptimeYear": "91.11%",
     "time": 359,
     "timeDay": 320,
-    "timeWeek": 343,
+    "timeWeek": 342,
     "timeMonth": 359,
     "timeYear": 359,
     "dailyMinutesDown": {
       "2026-12-14": 438,
       "2026-12-15": 1259,
       "2026-12-16": 1083,
-      "2026-12-17": 734
+      "2026-12-17": 719
     }
   },
   {
@@ -71,7 +71,7 @@
     "uptimeYear": "100.00%",
     "time": 323,
     "timeDay": 312,
-    "timeWeek": 319,
+    "timeWeek": 318,
     "timeMonth": 323,
     "timeYear": 323,
     "dailyMinutesDown": {}
@@ -89,7 +89,7 @@
     "uptimeYear": "99.91%",
     "time": 310,
     "timeDay": 291,
-    "timeWeek": 305,
+    "timeWeek": 304,
     "timeMonth": 310,
     "timeYear": 310,
     "dailyMinutesDown": {
