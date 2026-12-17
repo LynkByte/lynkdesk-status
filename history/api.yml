@@ -1,7 +1,7 @@
 url: https://api.lynkbyte.com/api/health
-status: up
-code: 200
-responseTime: 149
-lastUpdated: 2026-12-17T05:59:27.388Z
+status: down
+code: 400
+responseTime: 116
+lastUpdated: 2026-12-17T06:14:33.394Z
 startTime: 2026-11-20T08:10:36.541Z
 generator: Upptime <https://github.com/upptime/upptime>
